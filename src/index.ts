@@ -1,5 +1,5 @@
 import { getPosts } from './Posts';
-import { greet } from './LegacyModule';
+import { greet } from 'LegacyModule';
 import _ from 'lodash';   // библиотека для удобной работы с данными
 
 // гдавная функция приложения
